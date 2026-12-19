@@ -1,0 +1,314 @@
+{
+  "username": "rudro9",
+  "name": "RUDRO",
+  "role": "Creative Explorer who builds creative things",
+  "location": "DHAKA, BANGLADESH",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "left": 0.17,
+    "top": 0.16,
+    "width": 0.58,
+    "height": 0.47
+  },
+  "animation": {
+    "minSeconds": 10,
+    "maxSeconds": 14
+  },
+  "about": [
+    {
+      "message": "building RVTUNE, FLUX & exploring NeonIDE",
+      "when": "today"
+    },
+    {
+      "message": "Learning Flutter, Dart, Rust, TypeScript & system architecture",
+      "when": "this week"
+    },
+    {
+      "message": "developed my portfolio and cross-platform creative projects",
+      "when": "last month"
+    },
+    {
+      "message": "started my journey into software development and technology",
+      "when": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "HTML",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "css"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Flutter",
+      "icon": "flutter"
+    },
+    {
+      "name": "Dart",
+      "icon": "dart"
+    },
+    {
+      "name": "Rust",
+      "icon": "rust"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    },
+    {
+      "name": "Firebase",
+      "icon": "firebase"
+    },
+    {
+      "name": "Adobe Photoshop",
+      "icon": "custom:ps"
+    },
+    {
+      "name": "Adobe Premiere Pro",
+      "icon": "custom:pr"
+    },
+    {
+      "name": "FL Studio",
+      "icon": "custom:music"
+    }
+  ],
+  "projectsIntro": "Things I'm building and exploring.",
+  "projects": [
+    {
+      "name": "RVTUNE",
+      "description": "Offline music player for Android, built with Flutter and a Rust core.",
+      "language": "Dart",
+      "tags": [
+        "Flutter",
+        "Rust",
+        "Android",
+        "Offline"
+      ],
+      "url": "https://github.com/rudro9/RVTUNE"
+    },
+    {
+      "name": "FLUX",
+      "description": "Anonymous, ephemeral, end-to-end encrypted file sharing in the browser.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Vite",
+        "Tailwind",
+        "E2EE"
+      ],
+      "url": "https://github.com/rudro9/FLUX"
+    },
+    {
+      "name": "NeonIDE",
+      "description": "A new project I'm exploring right now.",
+      "language": null,
+      "tags": [
+        "Exploring"
+      ],
+      "url": "https://github.com/rudro9/NeonIDE"
+    },
+    {
+      "name": "Portfolio",
+      "description": "My personal portfolio: projects, creative work and ways to reach me.",
+      "language": null,
+      "tags": [
+        "Portfolio",
+        "Web"
+      ],
+      "url": "https://www.rvrudro.me"
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "sub": "@psy_co_void",
+      "url": "https://www.instagram.com/psy_co_void",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "sub": "@rudro9",
+      "url": "https://github.com/rudro9",
+      "icon": "github"
+    },
+    {
+      "label": "Discord",
+      "sub": "Say hi",
+      "url": "https://discord.com/users/1087425565021179944",
+      "icon": "discord"
+    },
+    {
+      "label": "Portfolio",
+      "sub": "rvrudro.me",
+      "url": "https://www.rvrudro.me",
+      "icon": "custom:globe"
+    },
+    {
+      "label": "Email",
+      "sub": "Get in touch",
+      "url": "mailto:rvgaming981@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "levels": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ],
+      "accent": "#E1141A"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "levels": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ],
+      "accent": "#FF5A5E"
+    }
+  },
+  "photoEqualize": 0.35,
+  "photoPolygon": [
+    [
+      0.4352,
+      0.1862
+    ],
+    [
+      0.5185,
+      0.1892
+    ],
+    [
+      0.6019,
+      0.2102
+    ],
+    [
+      0.6759,
+      0.2402
+    ],
+    [
+      0.7176,
+      0.3191
+    ],
+    [
+      0.7083,
+      0.3566
+    ],
+    [
+      0.662,
+      0.4017
+    ],
+    [
+      0.662,
+      0.4429
+    ],
+    [
+      0.6157,
+      0.488
+    ],
+    [
+      0.5972,
+      0.5706
+    ],
+    [
+      0.5787,
+      0.6231
+    ],
+    [
+      0.6481,
+      0.6456
+    ],
+    [
+      0.6667,
+      0.6982
+    ],
+    [
+      0.3056,
+      0.6982
+    ],
+    [
+      0.3056,
+      0.6456
+    ],
+    [
+      0.3194,
+      0.5931
+    ],
+    [
+      0.3056,
+      0.548
+    ],
+    [
+      0.2685,
+      0.5255
+    ],
+    [
+      0.2333,
+      0.488
+    ],
+    [
+      0.2361,
+      0.4354
+    ],
+    [
+      0.2222,
+      0.3904
+    ],
+    [
+      0.2148,
+      0.3529
+    ],
+    [
+      0.2315,
+      0.3003
+    ],
+    [
+      0.2778,
+      0.2477
+    ],
+    [
+      0.3519,
+      0.2065
+    ]
+  ],
+  "photoLocalContrast": 1.8,
+  "photoKeepTone": 0.55
+}
