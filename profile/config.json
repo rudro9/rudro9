@@ -16,7 +16,7 @@
   },
   "about": [
     {
-      "message": "building RVTUNE, FLUX & exploring NeonIDE",
+      "message": "building RVTUNE, FLUX & exploring Rekha",
       "when": "today"
     },
     {
@@ -125,13 +125,16 @@
       "url": "https://github.com/rudro9/FLUX"
     },
     {
-      "name": "NeonIDE",
-      "description": "A new project I'm exploring right now.",
-      "language": null,
+      "name": "Rekha",
+      "description": "Turn any place on earth into a map poster you can print, share or gift.",
+      "language": "TypeScript",
       "tags": [
-        "Exploring"
+        "React",
+        "Vite",
+        "MapLibre",
+        "Maps"
       ],
-      "url": "https://github.com/rudro9/NeonIDE"
+      "url": "https://github.com/rudro9/rekha"
     },
     {
       "name": "Portfolio",
